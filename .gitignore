@@ -1,0 +1,5 @@
+sample.csv
+*.sqlite
+.venv/
+.ipynb_checkpoints/
+__pycache__/
